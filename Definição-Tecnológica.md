@@ -6,6 +6,10 @@ Como dito anteriormente, a linguagem base do projeto será JavaScript utilizando
 
 1. Yarn, que é um gestor de dependências;
 2. Eslint, ferramenta para análise de código;
-3. prettier, ferramenta para formatar o código;
+3. Prettier, ferramenta para formatar o código;
 
 A API a ser construída seguirá os padrões REST, e as rotas montadas serão disponibilizadas em um arquivo json, montado no insomnia.
+
+## Tutoriais
+
+Para instalar yarn, Eslint, Prettier e todos os padrões utilizados nesse projeto, segue o [link de tutorial](https://www.notion.so/Padr-es-de-projeto-com-ESLint-Prettier-e-EditorConfig-0b57b47a24724c859c0cf226aa0cc3a7)
