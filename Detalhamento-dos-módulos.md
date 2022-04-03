@@ -11,4 +11,5 @@ Essa camada possui toda a regra de negócio do sistema. É ela quem definirá to
 ## Camada de Dados
 Essa camada é responsável por persistir os dados manipulados na API do sistema. Sua estrutura assemelha-se as classes desenvolvidas dentro da aplicação. Observe o diagrama de implementação na imagem a baixo.
 
-![v1](https://user-images.githubusercontent.com/23065588/161353025-cf0bf640-6581-46a1-a957-6ee2dfb4b9cb.png)
+![v1](https://user-images.githubusercontent.com/23065588/161408856-937dc7a7-2d68-4311-87f7-be2ee4aed1f5.png)
+
